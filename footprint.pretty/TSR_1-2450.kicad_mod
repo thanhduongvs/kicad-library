@@ -7,7 +7,7 @@
 		(at 0 -0.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "bce252e8-7a43-43a7-ad97-aad286c96c90")
+		(uuid "44c27e6e-381a-4f76-ac03-86f9fca40d10")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "58a6d225-f49f-418b-af22-6efb28411055")
+		(uuid "3ce7a961-7c40-4a09-b1c6-0a4ba6e9a466")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0b6a02d8-9746-463e-8017-de3a0d860d61")
+		(uuid "ea1e4019-cb05-4bd6-be96-d90ac9110139")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9cf2e39d-1428-4048-8c62-2434ab32961c")
+		(uuid "92fa1a6c-9f3e-488a-937e-5e45d6f1532b")
 		(effects
 			(font
 				(size 1 1)
@@ -64,13 +64,13 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "0d276255-59b4-46bf-8db0-fca31e88e619")
+		(uuid "2b501e7b-d853-4415-b919-9f545b969af8")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "be24764b-76c3-4df2-8d4a-34aa4c2a8c2c")
+		(uuid "8b60b7e2-86fb-40f5-9b09-0bcda9eaed6e")
 		(effects
 			(font
 				(size 1 1)
@@ -84,7 +84,7 @@
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a3e92f69-6757-409d-b589-de186f801024")
+		(uuid "01559f74-b27a-4dc5-a611-bb040e4f07d8")
 	)
 	(pad "2" thru_hole circle
 		(at 0 0)
@@ -92,7 +92,7 @@
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "28ed821d-a8ca-4c92-84e9-601a00011b62")
+		(uuid "977d575a-c539-448a-92db-66a9d959ef55")
 	)
 	(pad "3" thru_hole circle
 		(at 2.54 0)
@@ -100,7 +100,18 @@
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4346ebd9-4f81-485e-8c59-42c974a37ace")
+		(uuid "43b183dd-673c-4911-b59c-7276c20198ef")
 	)
 	(embedded_fonts no)
+	(model "${KICAD_LIB_PATH}/3dmodels/Module.3dshapes/PWRM-TH_L11.7-W7.5_TSR1-2450.step"
+		(offset
+			(xyz 0 4 3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
 )

@@ -1,0 +1,230 @@
+(footprint "MSOP10_3.0x3.0_P0.5_EP1.8x2.1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "10-Lead Plastic Micro Small Outline Package (MS) [MSOP] (see Microchip Packaging Specification 00000049BS.pdf)")
+	(tags "SSOP 0.5")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(uuid "694f0165-8de8-4a51-82bb-76cb0bf024e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MSOP10_3.0x3.0_P0.5_EP1.8x2.1"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "6625bcb2-777b-4375-8f04-d65696abe582")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "741abcca-3e6e-4b5b-9eed-acc6cefcd7bf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2409cdef-3741-4cb4-9ae6-a1742e24f823")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(clearance 0.2)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.5 1.5)
+		(end 1.5 -1.5)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "92199f44-0b85-4364-a20d-561b426cabc0")
+	)
+	(fp_poly
+		(pts
+			(xy -1.5 -1.5) (xy -1.5 -1) (xy -1 -1.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "76566a73-5641-491b-9817-592ed2e9d51e")
+	)
+	(fp_rect
+		(start -2.8 -1.7)
+		(end 2.8 1.7)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1a14a2e6-8167-47be-8ac0-ac0d80191842")
+	)
+	(fp_line
+		(start -1.5 -0.5)
+		(end -0.5 -1.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c103ac48-f697-49d2-8c86-b3dae8d2966f")
+	)
+	(fp_line
+		(start -1.5 1.5)
+		(end -1.5 -0.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "903a2ff3-1ef0-4e4d-b05f-24e9d4f1d13e")
+	)
+	(fp_line
+		(start -0.5 -1.5)
+		(end 1.5 -1.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "17d73321-278c-43fa-af60-51124831d2e0")
+	)
+	(fp_line
+		(start 1.5 -1.5)
+		(end 1.5 1.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6c9ce858-4a29-44c4-9184-9f21665a00e7")
+	)
+	(fp_line
+		(start 1.5 1.5)
+		(end -1.5 1.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3a99dd06-2f5d-4700-ad9e-89161220b847")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8fb8acdc-3222-44c0-856f-b53ef78439e7")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.2 -1)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2dbf6f49-97a8-4f7f-a9f5-7afacbf80b6c")
+	)
+	(pad "2" smd rect
+		(at -2.2 -0.5)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "280b9548-ad03-43af-b204-4ffdd5a6a08a")
+	)
+	(pad "3" smd rect
+		(at -2.2 0)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9aa5beb4-fe6e-4639-bd23-dae2ec9db7b4")
+	)
+	(pad "4" smd rect
+		(at -2.2 0.5)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b6e8b553-8f26-4383-a953-5d53ec880a37")
+	)
+	(pad "5" smd rect
+		(at -2.2 1)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b0f0b63-f8ab-49ae-94e3-7f1359a6d6dd")
+	)
+	(pad "6" smd rect
+		(at 2.2 1)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c41aeb28-ae6c-4e5e-96fe-2a599166a0b1")
+	)
+	(pad "7" smd rect
+		(at 2.2 0.5)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f968549e-86cc-4365-aed1-a3e6e52a70b4")
+	)
+	(pad "8" smd rect
+		(at 2.2 0)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b8b7ef55-5d3a-4e5d-be63-0ea2bc839c28")
+	)
+	(pad "9" smd rect
+		(at 2.2 -0.5)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6710a7b5-e88b-4f70-aebc-bf373cee2bc5")
+	)
+	(pad "10" smd rect
+		(at 2.2 -1)
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3a6521d0-1352-44ac-9859-2d4e0a961050")
+	)
+	(pad "11" smd rect
+		(at 0 0)
+		(size 2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f06df05c-ebc0-43cf-8109-10d3b0fc7c21")
+	)
+	(embedded_fonts no)
+	(model "${KICAD8_3DMODEL_DIR}/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

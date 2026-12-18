@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 90)
 		(layer "F.SilkS")
-		(uuid "62a29f84-5827-4b39-b1e2-acae64d787e9")
+		(uuid "da815b4b-8ad4-47e6-94ba-55fb55486cc7")
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -19,7 +19,7 @@
 	(property "Value" "HDR_P2.54_1x3"
 		(at 0 0 90)
 		(layer "User.1")
-		(uuid "eb1c2b30-19df-4ecd-b220-0cdb0d8c2f52")
+		(uuid "1f213250-1e96-4c54-87d0-faa00ea7dfb7")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b5caf522-c203-4727-9fc7-afe95abbae1b")
+		(uuid "5191205c-8b55-47e4-b0d5-3e591eaf2511")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "28d62176-e59a-41b0-86a2-203adb4be925")
+		(uuid "b181c8e2-b871-49fc-a0c7-2e4dd3f30607")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7c6760e1-a171-4bbe-9036-e4a908393ce6")
+		(uuid "dcf934ba-3e0a-4404-b0d3-4627661b6cb0")
 	)
 	(fp_line
 		(start -1.27 -3.81)
@@ -69,7 +69,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "623f60e6-4a0d-433c-8937-c42e697f59d9")
+		(uuid "94a6eff9-6708-4834-821b-2807c50324d0")
 	)
 	(fp_line
 		(start -1.27 -3.302)
@@ -79,7 +79,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2b0106df-1570-41cd-8040-6b92cdfc04be")
+		(uuid "9ff2ee11-54eb-4f0b-b012-1f5dedd1f252")
 	)
 	(fp_line
 		(start -1.27 3.81)
@@ -89,7 +89,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "08e74c0c-8614-4965-93ae-02dda8c8d3de")
+		(uuid "088db64b-5ab6-4546-abd3-00bd19d6edef")
 	)
 	(fp_line
 		(start 1.27 -3.81)
@@ -99,18 +99,18 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9af959f0-ddba-4d9f-a800-b25abc80f084")
+		(uuid "93bd5cf2-0d43-453f-abfa-68e702c05a12")
 	)
 	(fp_rect
-		(start -1.778 -4.318)
-		(end 1.778 4.318)
+		(start -1.27 -3.81)
+		(end 1.27 3.81)
 		(stroke
 			(width 0.0254)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "411f2a59-621f-48da-b923-d9f16c5c1365")
+		(uuid "c00105cd-31fd-4428-b98a-9fd9e0041b4a")
 	)
 	(fp_line
 		(start -1.27 -3.302)
@@ -120,7 +120,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "8960a25b-d924-449e-90c7-ad4a87a89b6d")
+		(uuid "f6956b44-6a4b-46c6-8a06-3bf455bc4fc8")
 	)
 	(fp_line
 		(start -1.27 3.81)
@@ -130,7 +130,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "21f5cd80-cdd8-44a7-9261-54f8cbdc0c00")
+		(uuid "f0955aea-7508-42aa-8b75-9a9985405664")
 	)
 	(fp_line
 		(start -0.762 -3.81)
@@ -140,7 +140,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "4da267e5-ff11-4804-a73a-7f9952759065")
+		(uuid "6ea9c3d7-a429-4e82-b1a3-cf668b27dfec")
 	)
 	(fp_line
 		(start 1.27 -3.81)
@@ -150,7 +150,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "cd520161-f733-4449-8100-5dec3542636f")
+		(uuid "9e550474-8e45-4d72-8350-e49e7f1b472a")
 	)
 	(fp_line
 		(start 1.27 3.81)
@@ -160,12 +160,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "99bd0984-0a8e-4e97-9ffc-57e50e97fcad")
+		(uuid "29ce97da-92dd-426a-aa1b-a1c27a322882")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 90)
 		(layer "F.Fab")
-		(uuid "9a8d7458-b672-4af3-8045-1d85ff2e0e10")
+		(uuid "50dfe0c5-d1d6-4709-9aa0-5e95faeaf5f3")
 		(effects
 			(font
 				(size 1 1)
@@ -181,7 +181,7 @@
 		(remove_unused_layers no)
 		(roundrect_rratio 0.1)
 		(thermal_bridge_angle 0)
-		(uuid "efd2d705-0797-43be-8150-70a2933d6612")
+		(uuid "2e49efd1-9727-45ee-bb28-435867d219c3")
 	)
 	(pad "2" thru_hole oval
 		(at 0 0)
@@ -190,7 +190,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 0)
-		(uuid "4cc445c2-e9f8-40dd-b327-ea218419a9f0")
+		(uuid "d9156638-c615-47bb-a522-297c28ada5f9")
 	)
 	(pad "3" thru_hole oval
 		(at 0 2.54)
@@ -199,7 +199,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 0)
-		(uuid "7ec68e2c-e7e7-4415-80f5-1755b48dfcaf")
+		(uuid "b031e3bc-bc45-43f8-a0bc-b86430bbc07f")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"

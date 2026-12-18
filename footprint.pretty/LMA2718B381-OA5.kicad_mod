@@ -1,0 +1,148 @@
+(footprint "LMA2718B381-OA5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "MEMS microphone LinkMems LMA2718B381-OA5, 2.75x1.85x0.9 mm, bottom port, land pattern theo datasheet v1.3 muc 7.1; lo am PCB 0.5 mm (tu chon)")
+	(tags "MEMS microphone bottom port LinkMems LMA2718")
+	(property "Reference" "REF**"
+		(at 0 -2.25 0)
+		(layer "F.SilkS")
+		(uuid "de0d279f-1ad7-43b0-a477-85190f5efb51")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "LMA2718B381-OA5"
+		(at 0 2.25 0)
+		(layer "F.Fab")
+		(uuid "46f37a22-2cab-4b40-ab27-7ca7db1df499")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16ad5c0d-38ed-438f-ae2e-ad3acc49fc38")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "82f5cea7-b33f-4add-a07e-1cbabb0a94b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.1 -1.5)
+		(end 1.1 1.5)
+		(stroke
+			(width 0.1778)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e9d14950-8752-4404-ac7a-24476231ab59")
+	)
+	(fp_rect
+		(start -1.45 -1.65)
+		(end 1.45 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "628ca010-ea4f-4c83-840e-68b4cb2370b8")
+	)
+	(fp_circle
+		(center 0 0.5)
+		(end 0.125 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e5d8db4a-09fe-422a-970d-5a5acebaff1e")
+	)
+	(fp_poly
+		(pts
+			(xy -0.925 -1.375) (xy 0.625 -1.375) (xy 0.925 -1.075) (xy 0.925 1.375) (xy -0.925 1.375)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fd567ba9-71dc-43ef-bde8-897e6b82bb63")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.2 90)
+		(layer "F.Fab")
+		(uuid "fbefe45c-346c-4ea8-bef5-9e37f5c54667")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0.5)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d6a4acf5-2222-4378-a99e-47e58df13aca")
+	)
+	(pad "1" smd rect
+		(at 0.475 -0.9775)
+		(size 0.65 0.545)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "210178c2-a004-41f6-ba07-b0a35073edae")
+	)
+	(pad "2" smd rect
+		(at -0.475 -0.9775)
+		(size 0.65 0.545)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5e731193-a6ca-4a64-af47-69b1b9833dbc")
+	)
+	(pad "3" smd custom
+		(at 0.6 0.5)
+		(size 0.25 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_circle
+				(center -0.6 0)
+				(end 0 0)
+				(width 0.25)
+				(fill no)
+			)
+		)
+		(uuid "752faa02-09b6-4bf1-b781-40e638ce9a66")
+	)
+	(embedded_fonts no)
+)

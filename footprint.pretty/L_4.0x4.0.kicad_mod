@@ -1,13 +1,13 @@
 (footprint "L_4.0x4.0"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(tags "SMD Vishay Inductor Low Profile")
 	(property "Reference" "REF**"
 		(at 0 -3 0)
 		(layer "F.SilkS")
-		(uuid "697752b0-2a72-4f09-9aef-9f2cd0f0b674")
+		(uuid "27247cb0-8990-4aa7-af03-e87de2815c36")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +18,7 @@
 	(property "Value" "L_4x4"
 		(at 0 3 0)
 		(layer "User.1")
-		(uuid "47d86889-eac5-4d3e-b19e-ab413b657d1d")
+		(uuid "ebfc44b4-e8ac-4056-b8f0-68ef34a151d2")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b7d553c7-2aed-4ebf-b617-9635e3c28db5")
+		(uuid "38be5b9e-849f-45ea-aced-9fa3ce9458a6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2d5da47e-cdc6-4919-a42c-3c56e4ea89a9")
+		(uuid "e988726f-0f47-4c79-8a7f-43388dcc621e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -2.54 -2.032)
 		(end 2.54 2.032)
@@ -62,7 +63,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "de7b169e-0490-4131-8490-0193580c9055")
+		(uuid "cce90386-c720-4195-b57b-237c73f517d4")
 	)
 	(fp_rect
 		(start -2.794 -2.286)
@@ -73,7 +74,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "79450892-3802-4b9d-b26b-bbeed7b43a2c")
+		(uuid "5b064191-69a5-4166-b710-2a3883aa3f07")
 	)
 	(fp_line
 		(start -2 -2)
@@ -83,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "0290f05c-d4ea-457d-b034-c01a8b119564")
+		(uuid "426e206a-329b-4028-ab93-9f250ad70aad")
 	)
 	(fp_line
 		(start -2 -1.115)
@@ -93,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "0391c6c4-604f-4577-9dfe-45b25c78dbb4")
+		(uuid "c73f2b2d-ec8c-4323-a04f-7c9af34e2d32")
 	)
 	(fp_line
 		(start -2 2)
@@ -103,7 +104,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "51bbc5f0-d0c1-42d2-8293-d7c174d38470")
+		(uuid "dbf3c262-df99-4210-98a4-dca765c66b6e")
 	)
 	(fp_line
 		(start -1.115 2)
@@ -113,7 +114,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "cb77c473-64e3-4364-ad11-bd5f1e36b912")
+		(uuid "5d74fe51-e2b6-4647-a4a7-a5e194c7acdf")
 	)
 	(fp_line
 		(start 1.115 -2)
@@ -123,7 +124,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "efa24f8c-aab1-477b-a242-0f49bce8be54")
+		(uuid "97861c64-475d-4bf4-959f-652dd7fae929")
 	)
 	(fp_line
 		(start 2 -2)
@@ -133,7 +134,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "7604e9d4-d191-4aaa-ae3f-16b74f243d52")
+		(uuid "c2f09ac8-4a2d-459f-aef9-864355dd05df")
 	)
 	(fp_line
 		(start 2 1.115)
@@ -143,7 +144,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "fcda296c-02e7-445b-b89b-3f764a7ed9d2")
+		(uuid "04408838-9d0d-4056-8a62-fbf72b970486")
 	)
 	(fp_line
 		(start 2 2)
@@ -153,12 +154,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "7f7c745f-5226-4f85-8040-14ee1f91e5e1")
+		(uuid "9de4c7a3-25f3-40a1-b51b-93b617a83d7e")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "370453be-7890-41b1-b06b-301653fb5902")
+		(uuid "c65bae21-1b86-44b6-9c93-9eeac9d43ba8")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -171,27 +172,16 @@
 		(size 1.2 3.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin 0.0762)
-		(uuid "86dcdf86-0364-4035-8e86-6ec934219ec7")
+		(uuid "7b430542-6eec-4e5e-88b8-820418dcf867")
 	)
 	(pad "2" smd rect
 		(at 1.8 0)
 		(size 1.2 3.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin 0.0762)
-		(uuid "64a8dd7b-b924-4faa-b25d-2904a64844b2")
+		(uuid "cb34bf6b-196b-43c8-857e-24877cb54cdf")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Vishay_IFSC-1515AH_4x4x1.8mm.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 	(model "${KICAD8_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Cenker_CKCS4018.step"
 		(offset
 			(xyz 0 0 0)

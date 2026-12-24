@@ -234,15 +234,4 @@
 		(uuid "a37ffb56-369f-46ab-b16f-6f87fe36603f")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/SMD-10_L3.2-W2.5-P0.70-BL_DAPU_INS5699S.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

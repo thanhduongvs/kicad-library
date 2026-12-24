@@ -258,15 +258,4 @@
 		(uuid "46e62355-b8fd-4f3f-a82d-f8159b8a9159")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-TH_TS-1038-A3B3-D2.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

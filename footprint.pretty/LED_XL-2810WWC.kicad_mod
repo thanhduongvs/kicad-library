@@ -271,15 +271,4 @@
 		(uuid "a0e0bf6a-201d-4652-8bfa-ac3941f29f74")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/LED-SMD_L3.5-W1.4-FD-1.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

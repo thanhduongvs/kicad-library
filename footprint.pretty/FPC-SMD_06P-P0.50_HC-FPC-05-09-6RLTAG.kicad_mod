@@ -193,15 +193,4 @@
 		(uuid "6a443da6-b8a5-4cfe-9c75-3ea60b93321c")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_16P-P0.50_HCTL_HC-FPC-05-09-16RLTAG.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

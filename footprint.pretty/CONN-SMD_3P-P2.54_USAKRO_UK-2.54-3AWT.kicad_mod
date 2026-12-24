@@ -40,9 +40,4 @@
 	(fp_line (start 6.19 1.18) (end 6.19 -2.57) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 6.19 -2.57) (end 6.19 5.23) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 6.19 5.23) (end -6.19 5.23) (layer F.CrtYd) (width 0.05))
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_3P-P2.54_USAKRO_UK-2.54-3AWT.wrl"
-		(offset (xyz 0.000 0.000 0.000))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
-	)
 )

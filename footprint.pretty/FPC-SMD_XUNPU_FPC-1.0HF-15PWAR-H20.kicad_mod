@@ -466,15 +466,4 @@
 		(uuid "e301b925-1c0a-4ee2-8f24-700e773b49f5")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/FPC-SMD_XUNPU_FPC-1.0HF-15PWAR-H20.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

@@ -225,15 +225,4 @@
 		(uuid "78628518-d252-4555-a7ab-6edefb03d5b1")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/VSON-10_L3.0-W2.0-P0.50-TL.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

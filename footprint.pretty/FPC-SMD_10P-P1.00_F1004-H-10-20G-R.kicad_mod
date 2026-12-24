@@ -237,15 +237,4 @@
 		(uuid "32ab1d18-e582-4b84-ae4a-0c66b270671a")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/FFC-SMD_10P-P1.00_F1004-H-10-20G-R.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

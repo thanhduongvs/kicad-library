@@ -481,15 +481,4 @@
 		(uuid "9ebe46ce-6814-4902-9634-71893edfad87")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/FFC-SMD_34P-P0.50_FH34SRJ-34S-0.5SH.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

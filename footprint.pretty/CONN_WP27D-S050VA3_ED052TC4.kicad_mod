@@ -490,15 +490,4 @@
 		(uuid "6882b597-4a42-4bb7-90cd-0a3b86fc3426")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_50P-P0.35_WP27D-S050VA3.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

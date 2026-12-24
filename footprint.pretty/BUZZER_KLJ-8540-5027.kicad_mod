@@ -196,15 +196,4 @@
 		(uuid "758a8053-230f-4b02-a004-4d96dac16a08")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/BUZ-SMD_4P-L8.5-W8.5-H4.0.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 90)
-		)
-	)
 )

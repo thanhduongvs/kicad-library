@@ -296,15 +296,4 @@
 		(uuid "db08b2e6-3897-4540-bbc9-d99f881670b0")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/QFN-24_L2.5-W2.5-P0.35-TL-EP1.4_PI3WVR626XEBEX.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

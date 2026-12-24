@@ -189,9 +189,4 @@
 	(fp_line (start 4.85 -5.05) (end 4.85 5.05) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.85 5.05) (end -4.85 5.05) (layer F.CrtYd) (width 0.05))
 	(fp_poly (pts (xy -5.499989 -5.200091) (xy -5.899988 -5.200091) (xy -5.899988 -4.800092) (xy -5.499989 -5.200091)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/COMM-SMD_18P-L10.1-W9.7-P1.1-TL_L76-LB.wrl"
-		(offset (xyz 0.000 0.000 0.000))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
-	)
 )

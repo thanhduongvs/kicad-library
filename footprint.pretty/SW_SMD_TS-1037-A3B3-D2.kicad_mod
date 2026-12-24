@@ -40,9 +40,4 @@
 	(fp_line (start -1.75 3.85) (end 1.75 3.85) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 1.75 3.85) (end 1.75 2.54) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 1.75 2.54) (end 3.55 2.54) (layer F.CrtYd) (width 0.05))
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/KEY-SMD_2P-L7.1-W6.6-P4.00-LS9.0.wrl"
-		(offset (xyz 0.000 0.000 0.000))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
-	)
 )

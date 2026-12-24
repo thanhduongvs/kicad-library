@@ -146,15 +146,4 @@
 		(uuid "52185232-7dd3-42e7-bd08-97344c7276a4")
 	)
 	(embedded_fonts no)
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/ANT-SMD_L9.5-W2.1-H1.0.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

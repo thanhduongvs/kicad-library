@@ -6632,7 +6632,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Shift Register"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8335,7 +8335,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Analog Switch"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9521,7 +9521,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Buffer"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10853,7 +10853,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "5V 3A Step-Down Voltage Regulator, TO-263"
+		(property "Description" "2Kbit Microwire Serial EEPROM, 16-bit organization, 2.5-5.5V, SOT-23-6"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16876,7 +16876,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "5V 3A Step-Down Voltage Regulator, TO-263"
+		(property "Description" "1.5A Low Dropout Linear Regulator, Fixed Output 3.3V"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -21946,6 +21946,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26447,7 +26448,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN JACK STEREO 6.35MM R/A"
+		(property "Description" "CONN JACK 3.5MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -26487,6 +26488,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28060,7 +28062,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Audio Class AB"
+		(property "SubCategory" "Audio Ground Isolation Amplifier"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28372,7 +28374,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Dual LED, common cathode on pin 3"
+		(property "Description" "Dual Schottky diode, common cathode, 30V, 200mA, SOT-23"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31043,7 +31045,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 4POS 2.54MM"
+		(property "Description" "CONN HEADER JST SH 4POS 1.0MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31083,6 +31085,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31379,7 +31382,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 2POS 2.54MM"
+		(property "Description" "CONN HEADER 4POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31419,6 +31422,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31671,7 +31675,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
+		(property "Description" "Block type EMI filter, 50V, 10A, SMD"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42504,7 +42508,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 2POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 1POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42544,6 +42548,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42775,6 +42780,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43267,6 +43273,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43788,6 +43795,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44338,6 +44346,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44935,7 +44944,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 22POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 16POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -44975,6 +44984,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -45601,7 +45611,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 22POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 19POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -45641,6 +45651,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46394,6 +46405,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46614,7 +46626,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 22POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 20POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -46654,6 +46666,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -47436,6 +47449,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -48276,6 +48290,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49105,7 +49120,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 23POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 24POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -49145,6 +49160,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50043,6 +50059,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50999,6 +51016,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -51944,7 +51962,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 28POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -51984,6 +52002,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53016,6 +53035,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53305,6 +53325,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53623,6 +53644,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53970,6 +53992,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -54346,6 +54369,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -54751,6 +54775,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55185,6 +55210,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55608,7 +55634,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 20POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -55648,6 +55674,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -56390,7 +56417,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 24POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -56430,6 +56457,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57288,7 +57316,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 26POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -57328,6 +57356,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58244,7 +58273,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 28POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -58284,6 +58313,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -59258,7 +59288,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 30POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -59298,6 +59328,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -60330,7 +60361,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 32POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -60370,6 +60401,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -61460,7 +61492,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 34POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -61500,6 +61532,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -62648,7 +62681,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 36POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -62688,6 +62721,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -63894,7 +63928,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 4POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -63934,6 +63968,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -64212,7 +64247,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 40POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -64252,6 +64287,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -65574,7 +65610,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 6POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -65614,6 +65650,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -65950,7 +65987,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 60POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -65990,6 +66027,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -67892,7 +67930,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 64POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -67932,6 +67970,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -69968,7 +70007,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 6POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -70008,6 +70047,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -70344,7 +70384,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 8POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -70384,6 +70424,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -70778,7 +70819,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 80POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -70818,6 +70859,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73300,7 +73342,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 8POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -73340,6 +73382,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73734,7 +73777,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 10POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -73774,6 +73817,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -74226,7 +74270,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 100POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -74266,6 +74310,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77328,7 +77373,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 10POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -77368,6 +77413,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77860,6 +77906,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -78410,6 +78457,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -78920,7 +78968,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 14POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -78960,6 +79008,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -79528,7 +79577,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 14POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -79568,6 +79617,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -80136,7 +80186,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 16POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -80176,6 +80226,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -80802,7 +80853,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 16POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -80842,6 +80893,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -81468,7 +81520,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 18POS 2.54MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -81508,6 +81560,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -82216,7 +82269,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Header"
+		(property "SubCategory" "FFC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -82232,6 +82285,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -82992,6 +83046,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -85068,6 +85123,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -88537,6 +88593,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -89139,6 +89196,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -90111,7 +90169,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Header"
+		(property "SubCategory" "FFC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -90127,6 +90185,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -90749,7 +90808,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Header"
+		(property "SubCategory" "FFC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -90765,6 +90824,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -92575,7 +92635,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "PCB"
+		(property "Category" "Circuit Breaker"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -93196,6 +93256,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -95198,6 +95259,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -97193,6 +97255,7 @@
 			(at 2.54 -6.35 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -97450,7 +97513,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Standard IDC20 Male Connector, ARM legacy JTAG and SWD interface"
+		(property "Description" "20 Position Header (2x10), UART, reset/power control, 3.3V and 5V supply"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -97490,6 +97553,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -98063,6 +98127,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -98658,6 +98723,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -101035,7 +101101,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Header"
+		(property "SubCategory" "FFC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -101051,6 +101117,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -102324,7 +102391,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 3"
+		(property "Description" "Four pin crystal, GND on pins 2 and 4"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -103322,7 +103389,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "DAC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -103817,6 +103884,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -104145,6 +104213,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -105085,6 +105154,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -107941,6 +108011,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -110463,6 +110534,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -113583,6 +113655,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -116666,7 +116739,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Analog Switch"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -117121,7 +117194,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
+		(property "Description" "Common mode choke, 1400 ohm at 100MHz, SMD"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -119084,7 +119157,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "RTC Clock/Calendar "
+		(property "SubCategory" "RTC Clock/Calendar"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -120822,7 +120895,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "Clock Generator"
+		(property "Category" "IC"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -120834,7 +120907,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "Clock Generator"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -121308,6 +121381,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -121748,7 +121822,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Digital NPN Transistor, 100k/100k, SOT-23"
+		(property "Description" "Digital NPN Transistor, 4.7k/47k, 50V, 100mA, SOT-416FL"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -123396,7 +123470,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 420V Vrms, 0.8A If, ABS SMD package"
+		(property "Description" "Diode bridge rectifier"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -123789,7 +123863,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 420V Vrms, 0.8A If, ABS SMD package"
+		(property "Description" "Glass Passivated Bridge Rectifier, 200V, 2A, DBLS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -124182,7 +124256,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 420V Vrms, 0.8A If, ABS SMD package"
+		(property "Description" "Bridge Rectifier, 800V, 6A, KBL"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -125458,6 +125532,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1 1)
@@ -127296,7 +127371,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -127862,7 +127937,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -128488,7 +128563,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "IC"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -131306,7 +131381,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, WSON6"
+		(property "Description" "Common mode filter with integrated ESD protection, single differential pair, UFQFN-6"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -134756,7 +134831,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "IC"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -136867,7 +136942,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
+		(property "Description" "Dual channel DC Optocoupler, transistor output, SOIC-8"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -137370,7 +137445,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
+		(property "Description" "Quad channel DC Optocoupler, transistor output, SSOP-16"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -138042,7 +138117,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Fan Controller"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -138350,7 +138425,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "4 channel EMI filters with integrated ESD protection, DFN-8"
+		(property "Description" "2 channel EMI filter with integrated ESD protection, DFN-6"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -143380,7 +143455,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Quintuple bidirectional transil, Suppressor for ESD protection, 6V1 Breakdown, SOT-23-6"
+		(property "Description" "Quad Transil array for ESD protection, 5.3V Breakdown, SOT-23-5"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -143860,7 +143935,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "MCU"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -148209,7 +148284,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "IC"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -148221,7 +148296,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "WiFi + Bluetooth"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -149889,7 +149964,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "Isolated"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -149901,7 +149976,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "Isolated Power"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -151084,7 +151159,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Dual NMOS transistor, 6 pin package"
+		(property "Description" "Dual NMOS transistor, SOIC-8"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -151562,7 +151637,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Dual PMOS transistor, 6 pin package"
+		(property "Description" "Dual PMOS transistor, SOIC-8"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -152881,7 +152956,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 40POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -152921,6 +152996,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -153810,7 +153886,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 22POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -153850,6 +153926,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -154426,7 +154503,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 24POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -154466,6 +154543,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -155078,7 +155156,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 24POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -155118,6 +155196,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -155730,7 +155809,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 28POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -155770,6 +155849,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -156454,7 +156534,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 2POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -156711,7 +156791,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 3POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -156986,7 +157066,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 6POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -157026,6 +157106,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -157314,7 +157395,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 8POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -157354,6 +157435,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -157678,7 +157760,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 40POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -157718,6 +157800,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -159004,7 +159087,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN FFC FPC 10POS 0.5MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -159044,6 +159127,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -159514,7 +159598,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN FFC FPC 16POS 0.5MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -159554,6 +159638,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -160198,7 +160283,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN FFC FPC 6POS 0.5MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -160238,6 +160323,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -160592,7 +160678,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN FPC 40POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -160616,7 +160702,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Header"
+		(property "SubCategory" "FFC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -161973,7 +162059,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN FPC 50POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -161997,7 +162083,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Header"
+		(property "SubCategory" "FFC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -163644,7 +163730,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 15POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -168006,7 +168092,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"
+		(property "Description" "1Gb SPI NAND Flash Memory, Standard/Dual/Quad SPI, 3.3V, WSON-8"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -198924,24 +199010,6 @@
 				)
 			)
 			(pin passive line
-				(at -53.34 -20.32 0)
-				(length 2.54)
-				(name "ENB"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at -2.54 -30.48 0)
 				(length 2.54)
 				(name "CRX2p"
@@ -199096,6 +199164,24 @@
 					)
 				)
 				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -53.34 -20.32 0)
+				(length 2.54)
+				(name "ENB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -199638,6 +199724,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -200286,6 +200373,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -201257,7 +201345,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "AXICOM HF3 relay, 3GHz, SPDT RF Switching Relay, 75ohm, 3Vdc, Single-Side Stable"
+		(property "Description" "Hongfa Subminiature Signal Relay, SPDT, 12VDC coil"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -201767,7 +201855,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 420V Vrms, 0.8A If, ABS SMD package"
+		(property "Description" "AC-DC Power Module, 85-265VAC Input, 12V 416mA Output, 5W"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -201779,7 +201867,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "Diode"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -201791,7 +201879,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "AC DC Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -202169,7 +202257,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "Isolated"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -202181,7 +202269,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "Isolated Power"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -202458,7 +202546,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "Isolated"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -202470,7 +202558,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "Isolated Power"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -204840,7 +204928,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Heatsink with electrical connection, 3 pin"
+		(property "Description" "Heatsink with electrical connection, 1 pin"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -205377,7 +205465,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Heatsink with electrical connection, 3 pin"
+		(property "Description" "Heatsink with electrical connection, 4 pin"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -207798,7 +207886,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Standard IDC20 Male Connector, ARM legacy JTAG and SWD interface"
+		(property "Description" "IDC Male Connector, 2x5, 1.27mm pitch"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -207838,6 +207926,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -208203,7 +208292,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Standard IDC20 Male Connector, ARM legacy JTAG and SWD interface"
+		(property "Description" "IDC Male Connector, 2x13, 2.54mm pitch"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -208243,6 +208332,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -208881,7 +208971,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina226.pdf"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -208893,7 +208983,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"
+		(property "Description" "Bidirectional Current/Power Monitor, 36V, 16-bit, I2C, VSSOP-10"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -208917,7 +209007,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "Current/Power Monitor"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -208940,7 +209030,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -208952,7 +209042,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer Part" ""
+		(property "Manufacturer Part" "INA226AIDGSR"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -208964,7 +209054,7 @@
 				(justify left)
 			)
 		)
-		(property "Distributor" ""
+		(property "Distributor" "LCSC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -208976,7 +209066,7 @@
 				(justify left)
 			)
 		)
-		(property "Distributor Part" ""
+		(property "Distributor Part" "C49851"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -209012,7 +209102,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "flash memory SPI"
+		(property "ki_keywords" "current power voltage monitor shunt I2C SMBus"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -209023,7 +209113,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "SOIC*5.23x5.23mm*P1.27mm*"
+		(property "ki_fp_filters" "VSSOP10*3.0x3.0*P0.5*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -209148,7 +209238,7 @@
 						)
 					)
 				)
-				(number "5"
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -216851,7 +216941,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Isolated RS485"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -217681,7 +217771,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 10POS 2.54MM, JTAG/SWD"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -217721,6 +217811,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -218107,6 +218198,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -218353,7 +218445,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN JACK STEREO 6.35MM R/A"
+		(property "Description" "CONN JACK 3.5MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -218393,6 +218485,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -218852,7 +218945,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN JACK STEREO 6.35MM R/A"
+		(property "Description" "CONN JACK 3.5MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -218892,6 +218985,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -219197,6 +219291,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -219625,7 +219720,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN JACK STEREO 6.35MM R/A"
+		(property "Description" "CONN JACK 3.5MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -219665,6 +219760,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -220163,6 +220259,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -220452,7 +220549,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Jetson Orin NX / Orin Nano module connector, DDR4 SODIMM socket, 260 positions, 0.5mm pitch, 9.2mm height, right angle, SMD"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220475,7 +220572,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "SODIMM"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220497,7 +220594,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "TE Connectivity"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220508,7 +220605,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" ""
+		(property "Manufacturer Part" "2309413-1"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220519,7 +220616,7 @@
 				)
 			)
 		)
-		(property "Distributor" ""
+		(property "Distributor" "LCSC"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220530,7 +220627,7 @@
 				)
 			)
 		)
-		(property "Distributor Part" ""
+		(property "Distributor Part" "C2766246"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -225369,6 +225466,24 @@
 				)
 			)
 			(pin passive line
+				(at -5.08 -58.42 0)
+				(length 5.08)
+				(name "PCIE0_TX2_P"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "150"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
 				(at -5.08 -66.04 0)
 				(length 5.08)
 				(name "PCIE0_RX2_P"
@@ -225685,24 +225800,6 @@
 					)
 				)
 				(number "183"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -58.42 0)
-				(length 5.08)
-				(name "PCIE0_TX2_P"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "200"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -232188,7 +232285,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "IC"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -237606,7 +237703,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Four USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-48"
+		(property "Description" "Four USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-64"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -239019,7 +239116,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "IC"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -240692,7 +240789,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "LCD 12x2, 8 bit parallel bus, 3V or 5V VDD"
+		(property "Description" "LCD 16x2, 8 bit parallel bus, 3V or 5V VDD"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -241406,7 +241503,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "3 Lines, 12 character alpha numeric LCD, transreflective STN and FSTN Gray, I2C, single or dual power"
+		(property "Description" "LCD 20x4 alphanumeric, I2C"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -243512,7 +243609,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Single Digit 7-segment RGB LED Display, 1-inch digit height, common anode"
+		(property "Description" "Single Digit 7-segment LED Display, 2.3-inch digit height, common anode"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -245269,7 +245366,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "RGB LED, red/green/blue/anode"
+		(property "Description" "Dual color LED, red/green, common anode"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -245802,7 +245899,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "RGB LED, red/green/blue/anode"
+		(property "Description" "RGB LED, red/green/blue, common anode"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -249151,7 +249248,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Positive 1.5A 35V Linear Regulator, Fixed Output 5V, TO-220/TO-263/TO-252"
+		(property "Description" "Positive 1.5A Linear Regulator, Adjustable Output 1.25-37V"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -260178,6 +260275,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -262261,7 +262359,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Boost Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -279868,7 +279966,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "5V 3A Step-Down Voltage Regulator, TO-263"
+		(property "Description" "Triple SPDT CMOS Analog Switch, High-Speed, Low-Voltage, 2-5.5V"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -282162,7 +282260,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "NAND Gate"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -282602,7 +282700,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Flip-Flop"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -283042,7 +283140,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "NOR Gate"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -283482,7 +283580,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "NAND Gate"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -283922,7 +284020,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Monostable Multivibrator"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -286068,7 +286166,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "ADC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -286340,24 +286438,6 @@
 				)
 			)
 			(pin passive line
-				(at 22.86 -43.18 180)
-				(length 2.54)
-				(name "DGND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at -2.54 -17.78 0)
 				(length 2.54)
 				(name "CH5"
@@ -286512,6 +286592,24 @@
 					)
 				)
 				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 22.86 -43.18 180)
+				(length 2.54)
+				(name "DGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -314710,6 +314808,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -315455,7 +315554,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -320547,7 +320646,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Buck Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -328236,7 +328335,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -329396,7 +329495,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -335878,7 +335977,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -341574,7 +341673,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"
+		(property "Description" "256Mb Serial NOR Flash Memory, Standard/Dual/Quad SPI, 1.8V, WPDFN-8"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -345752,7 +345851,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 2POS 2.54MM"
+		(property "Description" "CONN HEADER 2POS 1.25MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -345792,6 +345891,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -346070,6 +346170,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -346583,6 +346684,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -348700,7 +348802,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "Murata Wi-Fi + Bluetooth Module"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -356227,7 +356329,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, WSON6"
+		(property "Description" "1A Very Low Dropout Voltage Regulator, Adjustable Output, WLCSP-6"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -356569,7 +356671,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "ADC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -357081,7 +357183,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "ADC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -367571,7 +367673,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Single Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+		(property "Description" "Precision High-Speed Transimpedance Amplifier, 90MHz"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -371291,7 +371393,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Crystal Clock Oscillator, DIP8-style metal package"
+		(property "Description" "Crystal Clock Oscillator, SMD 4 pin"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -371589,7 +371691,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 27POS 2.54MM"
+		(property "Description" "CONN FFC FPC 30POS"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -373747,7 +373849,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Voltage Level"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -374079,7 +374181,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -377038,7 +377140,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Keypad Scanner"
+		(property "SubCategory" "IO Expander"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -383736,7 +383838,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Audio Codec"
+		(property "SubCategory" "Audio DAC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -384779,7 +384881,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -386245,7 +386347,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -387480,7 +387582,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -389513,7 +389615,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -392586,7 +392688,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Ultrasonic Sensing Transformer"
+		(property "Description" "Push-Pull Isolation Power Transformer, 1CT:3CT, SMD"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -394419,6 +394521,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -406993,7 +407096,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "Synchronous Step-Down Regulato"
+		(property "SubCategory" "Synchronous Step-Down Regulator"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -407765,7 +407868,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -409496,7 +409599,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Low Capacitance TVS Diode Array, 3.3V Standoff, 8 Channels, UDFN-9"
+		(property "Description" "Low Capacitance TVS Diode Array, 5V Standoff, 2 Channels, DFN-6"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -411729,7 +411832,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Low Capacitance TVS Diode Array, 3.3V Standoff, 8 Channels, UDFN-9"
+		(property "Description" "Low Capacitance TVS Diode Array, 5V Standoff, 4 Channels, DFN-10"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -413568,7 +413671,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Voltage Reference"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -475835,6 +475938,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -477330,6 +477434,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -480451,6 +480556,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -483809,6 +483915,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -489277,7 +489384,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "A microcontroller by Raspberry Pi, dual CPU architecture (ARM Cortex-M33 / RISC-V Hazard3), 150MHz, no flash, 520KB SRAM, 12 PIO state machines, VQFN-60"
+		(property "Description" "A microcontroller by Raspberry Pi, dual CPU architecture (ARM Cortex-M33 / RISC-V Hazard3), 150MHz, 2MB flash, 520KB SRAM, 12 PIO state machines, VQFN-60"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -497815,6 +497922,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -499822,7 +499930,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "American Zettler, Microminiature Polarised Dual Pole Relay"
+		(property "Description" "Miniature Signal Relay, DPDT, 5VDC coil"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -500521,7 +500629,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "American Zettler, Microminiature Polarised Dual Pole Relay"
+		(property "Description" "Hongfa Subminiature Power Relay, SPST-NO, 12VDC coil"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -500994,7 +501102,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "AXICOM HF3 relay, 3GHz, SPDT RF Switching Relay, 75ohm, 3Vdc, Single-Side Stable"
+		(property "Description" "Songle Power Relay, SPDT, 5VDC coil"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -502752,6 +502860,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -507021,7 +507130,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER JST SH R/A SMD 4POS 1.0MM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -507061,6 +507170,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -515084,6 +515194,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -515617,7 +515728,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" " LED Integrated"
+		(property "SubCategory" "LED Integrated"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -519446,7 +519557,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "MOSFET"
+		(property "Category" "IC"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -519458,7 +519569,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "Power Switch"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -520102,7 +520213,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "MOSFET"
+		(property "Category" "IC"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -520114,7 +520225,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "Power Switch"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -522081,7 +522192,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Low Capacitance TVS Diode Array, 3.3V Standoff, 8 Channels, UDFN-9"
+		(property "Description" "Asymmetrical TVS Diode for RS-485, -7V/+12V, SOT-23"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -527580,6 +527691,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -531091,6 +531203,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -533655,6 +533768,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -536363,6 +536477,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -538783,6 +538898,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -546013,7 +546129,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 6POS 2.54MM, ST-Link SWD"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -546053,6 +546169,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -557963,7 +558080,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"
+		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 8KB RAM, 64 MHz, 2.0-3.6V, 30 GPIO, LQFP32"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -560935,24 +561052,6 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -86.36 0)
-				(length 2.54)
-				(name "EPAD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 27.94 -5.08 180)
 				(length 2.54)
 				(name "PA0"
@@ -561647,6 +561746,24 @@
 					)
 				)
 				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -86.36 0)
+				(length 2.54)
+				(name "EPAD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -625112,7 +625229,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -627479,7 +627596,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" ""
+		(property "SubCategory" "PMIC"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -630501,7 +630618,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "CONN HEADER VERT 20POS 2.54MM, SWD + VCOM"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -630541,6 +630658,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -638697,7 +638815,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "Button"
+		(property "Category" "Switch"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -638947,7 +639065,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Switch, single pole double throw"
+		(property "Description" "Slide switch, double pole double throw"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -640104,7 +640222,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "RF"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -642705,6 +642823,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -644137,6 +644256,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1 1)
@@ -647585,7 +647705,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "DC DC Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -647896,7 +648016,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 10P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -647936,6 +648056,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -648666,6 +648787,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -649462,7 +649584,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 17P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -649502,6 +649624,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -650563,7 +650686,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 2P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -650603,6 +650726,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -650869,7 +650993,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 3P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -650909,6 +651033,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -651228,7 +651353,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 4P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -651268,6 +651393,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -651640,7 +651766,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 5P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -651680,6 +651806,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -652105,7 +652232,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 8P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -652145,6 +652272,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -652729,7 +652857,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TERM BLK 12P SIDE ENT 5.08MM PCB"
+		(property "Description" "TERM BLK 9P SIDE ENT 5.08MM PCB"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -652769,6 +652897,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -657056,7 +657185,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
+		(property "Description" "High-Speed CAN Transceiver, SOIC-8"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -657763,7 +657892,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
+		(property "Description" "High-Speed CAN Transceiver, SOIC-8"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -660265,7 +660394,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, WSON6"
+		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, SOT-23-5"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -660568,7 +660697,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, WSON6"
+		(property "Description" "1A Low Dropout Voltage Regulator, Fixed Output 1.2V, SOT-23-5"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -661716,7 +661845,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "IC"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -661728,7 +661857,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "DC DC Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -664697,7 +664826,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Power Switch"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -664879,24 +665008,6 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -15.24 0)
-				(length 2.54)
-				(name "ON"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at -2.54 -10.16 0)
 				(length 2.54)
 				(name "VBIAS"
@@ -664907,6 +665018,24 @@
 					)
 				)
 				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -15.24 0)
+				(length 2.54)
+				(name "ON"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -666519,7 +666648,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "5V 3A Step-Down Voltage Regulator, TO-263"
+		(property "Description" "5A Step-Down Voltage Regulator, 4.5-60V Input, Adjustable Output, SOIC-8 EP"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -667265,7 +667394,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Boost Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -674372,7 +674501,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "DC DC Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -675195,7 +675324,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, WSON6"
+		(property "Description" "Single Key Capacitive Touch Detector, SOT-23-6"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -681239,7 +681368,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Fiducial Marker"
+		(property "Description" "PCB capacitive touch pad"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -681471,7 +681600,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TEZ0.5/D/x, 0.5VA, Single Secondary, Cast Resin Transformer, PCB"
+		(property "Description" "Transformer, 30.0x36.0mm"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -688991,6 +689120,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -690392,6 +690522,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -690842,6 +690973,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -691874,6 +692006,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -692906,6 +693039,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -693494,6 +693628,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -694082,6 +694217,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -694534,6 +694670,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -695016,6 +695153,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -695498,6 +695636,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -696325,6 +696464,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -696852,6 +696992,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -697621,6 +697762,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -698269,6 +698411,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -699357,7 +699500,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "USB Full-Featured Type-C Receptacle connector"
+		(property "Description" "USB 2.0-only Type-C Receptacle connector, 16 pin"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -699397,6 +699540,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -700271,6 +700415,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -701322,6 +701467,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -702141,6 +702287,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -703269,6 +703416,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -704038,6 +704186,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -704776,7 +704925,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "IC"
+		(property "Category" "Connector"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -704788,7 +704937,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "Lightning"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -704804,6 +704953,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -704970,24 +705120,6 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -22.86 0)
-				(length 2.54)
-				(name "ID_L1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at -2.54 -15.24 0)
 				(length 2.54)
 				(name "VBUS"
@@ -705034,6 +705166,24 @@
 					)
 				)
 				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -22.86 0)
+				(length 2.54)
+				(name "ID_L1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -705139,6 +705289,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -706005,6 +706156,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1 1)
@@ -707593,7 +707745,7 @@
 				(justify left)
 			)
 		)
-		(property "Category" "Modue"
+		(property "Category" "Module"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -707605,7 +707757,7 @@
 				(justify left)
 			)
 		)
-		(property "SubCategory" "LDO Regulator"
+		(property "SubCategory" "DC DC Converter"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -707956,7 +708108,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "ESD protection diode"
+		(property "Description" "Varistor"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -718550,194 +718702,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WP27D-S050VA3-R15000"
-		(pin_names
-			(offset 1.016)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 0 3.81 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "WP27D-S050VA3-R15000"
-			(at 0 1.27 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 8.89 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Category" "Connector"
-			(at 0 11.43 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "SubCategory" "Header"
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Package" "Package"
-			(at 0 8.89 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer Part" ""
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Distributor" ""
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Distributor Part" ""
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Distributor Alternate" ""
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Distributor Part Alternate" ""
-			(at 0 13.97 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(hide yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_keywords" "CON12 2.54MM"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "WS2812B"
 		(pin_names
 			(offset 0.254)
@@ -721332,7 +721296,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
+		(property "Description" "Welding terminal, M4"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -721923,7 +721887,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Buck DC/DC Converter, 2A, 3.3V Output Voltage, 4.5-40V Input Voltage"
+		(property "Description" "Buck DC/DC Converter, 2A, 5V Output Voltage, 4.5-40V Input Voltage"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -754739,6 +754703,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -755904,7 +755869,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 12POS 2.54MM"
+		(property "Description" "Micro SD Card Socket with card detection pin"
 			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -755944,6 +755909,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -756305,6 +756271,7 @@
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace yes)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
